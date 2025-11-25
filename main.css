@@ -1,0 +1,63 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  display: grid;
+  height: 100vh;
+  background:crimson;
+  justify-content: center;
+  align-content: center;
+}
+
+
+
+.Calculator {
+  width: 500px;
+  overflow: hidden;
+  border-radius: 10px;
+  background-color: hsl(0, 0%, 15%);
+  font-family: sans-serif;
+}
+
+
+input {
+  width: 100%;
+  outline: none;
+  border: none;
+  border-bottom: black 3px solid;
+  padding: 20px;
+  font-size: 4rem;
+  background-color: hsl(0, 0%, 15%);
+  color: white;
+}
+
+
+ul {
+  display: grid;
+  grid-template-columns: repeat(4,1fr);
+  gap: 10px;
+  padding: 25px;
+}
+
+
+ul li {
+  list-style: none;
+  background-color: black;
+  color: white;
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 3em;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+ul li.operator {
+  background-color: rgb(100%, 71%, 30%);
+}
